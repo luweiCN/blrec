@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-readonly registry='www.luwei.space:4008'
+readonly registry='harbor.luwei.host'
 readonly image="${registry}/blrec/blrec-vision-lab"
 
 fail() {
