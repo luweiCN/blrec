@@ -95,7 +95,7 @@ def test_vision_lab_has_independent_test_and_release_workflows() -> None:
     assert '-o UserKnownHostsFile="$known_hosts"' in release
     assert 'timeout-minutes: 30' in release
     assert 'ghcr.io/luweicn/blrec-vision-lab' not in release
-    assert "readonly registry='www.luwei.space:4008'" in publisher
+    assert "readonly registry='harbor.luwei.host'" in publisher
     assert 'head -c "$image_size" | /usr/bin/docker load' in publisher
     assert '/usr/bin/docker build' not in publisher
     assert '/usr/bin/docker push "$image:$release_tag"' in publisher

@@ -2,7 +2,7 @@ name: blrec-vision-lab
 
 services:
   vision-lab:
-    image: ${VISION_LAB_IMAGE_REPOSITORY:-www.luwei.space:4008/blrec/blrec-vision-lab}:${VISION_LAB_IMAGE_TAG:-vision-lab-v0.3.58}
+    image: ${VISION_LAB_IMAGE_REPOSITORY:-harbor.luwei.host/blrec/blrec-vision-lab}:${VISION_LAB_IMAGE_TAG:-vision-lab-v0.3.58}
     container_name: blrec-vision-lab
     network_mode: host
     restart: unless-stopped
